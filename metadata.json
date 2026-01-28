@@ -1,0 +1,7 @@
+{
+  "name": "Insignia Marketing MAC - Premium Real Estate",
+  "description": "Enterprise-level real estate marketing and property consultancy platform for Islamabad, Murree, and surrounding hill areas, focused on investor-ready property listings and strategic developments.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

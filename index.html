@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insignia Marketing MAC | Premium Real Estate Architecture</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-bg: #0E141B;
+      --section-bg: #141C25;
+      --accent-gold: #C9A24D;
+      --accent-green: #2F6B4F;
+      --heading-text: #F5F7FA;
+      --body-text: #C9D1D9;
+      --muted-text: #8B949E;
+      --border-color: #1F2933;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--primary-bg);
+      color: var(--body-text);
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, h5, h6, .font-serif {
+      font-family: 'Playfair Display', serif;
+      color: var(--heading-text);
+    }
+    .text-gold { color: var(--accent-gold); }
+    .bg-gold { background-color: var(--accent-gold); }
+    .border-gold { border-color: var(--accent-gold); }
+    .text-muted { color: var(--muted-text); }
+    .bg-section { background-color: var(--section-bg); }
+    
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--primary-bg); }
+    ::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 10px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--accent-gold); }
+
+    /* Glow Effect */
+    .glow-gold:hover {
+      box-shadow: 0 0 20px rgba(201, 162, 77, 0.25);
+    }
+    
+    /* Social Icon Glow */
+    .social-glow:hover {
+      box-shadow: 0 0 15px rgba(201, 162, 77, 0.4);
+      color: var(--accent-gold);
+      border-color: var(--accent-gold);
+      transform: scale(1.1);
+    }
+    
+    .transition-premium {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="selection:bg-[#C9A24D] selection:text-white">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
